@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f8f5" />
+    <meta name="description" content="منهج متكامل لتعلم أساسيات البرمجة باستخدام Python — من التفكير الحاسوبي إلى بناء برامج منظمة وقابلة للاختبار." />
+    <meta name="author" content="Mohamed Yehia Abd EL-Salam" />
+    <title>أساسيات البرمجة باستخدام Python</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <a class="skip-link" href="#content">انتقل إلى محتوى الكتاب</a>
+    <div class="reading-progress" aria-hidden="true"><span id="progressBar"></span></div>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar" aria-label="التنقل في الكتاب">
+        <a class="brand" href="#top" aria-label="العودة إلى بداية الكتاب">
+          <span class="brand-mark" aria-hidden="true">Py</span>
+          <span class="brand-copy"><strong>دفتر Python</strong><small>إعداد <span class="author-name" dir="ltr">Mohamed Yehia Abd EL-Salam</span></small></span>
+        </a>
+        <div class="nav-heading"><span>محتويات الكتاب</span><span class="nav-count" id="chapterCount">—</span></div>
+        <label class="search-box">
+          <span class="search-icon" aria-hidden="true">⌕</span>
+          <input id="navSearch" type="search" placeholder="ابحث في الفصول…" autocomplete="off" aria-label="ابحث في الفصول" />
+          <kbd>/</kbd>
+        </label>
+        <nav class="chapter-nav" id="chapterNav" aria-label="فصول الكتاب"></nav>
+        <div class="sidebar-footer"><span class="status-dot"></span><span>رحلة تعلّم عملية، خطوة بخطوة</span></div>
+      </aside>
+
+      <main class="main-column" id="top">
+        <header class="topbar">
+          <button class="icon-button menu-toggle" id="menuToggle" type="button" aria-label="فتح قائمة الفصول" aria-expanded="false" aria-controls="sidebar"><span></span><span></span></button>
+          <div class="breadcrumb"><span>دليل تعليمي</span><span class="crumb-sep">/</span><span>Python</span></div>
+          <div class="top-actions">
+            <span class="reading-label"><span class="status-dot"></span>مرجعك للبرمجة</span>
+            <button class="icon-button theme-toggle" id="themeToggle" type="button" aria-label="تفعيل المظهر الداكن" title="تبديل المظهر"><span id="themeIcon" aria-hidden="true">◐</span></button>
+          </div>
+        </header>
+
+        <section class="hero" aria-labelledby="heroTitle">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span>منهج متكامل · 22 فصلاً</div>
+            <h1 id="heroTitle">أساسيات البرمجة<br /><span>باستخدام Python</span></h1>
+            <p class="hero-subtitle">من التفكير الحاسوبي إلى الممارسات الهندسية — تعلّم كيف تحوّل المشكلة إلى برنامج واضح، قابل للاختبار والتطوير.</p>
+            <p class="author-credit">إعداد وتطوير <span class="author-name" dir="ltr">Mohamed Yehia Abd EL-Salam</span></p>
+            <div class="hero-meta"><span class="meta-icon">◷</span><span>من نقطة الصفر حتى بناء برامج منظمة</span><span class="meta-divider"></span><span class="meta-pill">مناسب لعمر 15+</span></div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="code-card"><div class="code-dots"><i></i><i></i><i></i><span>hello.py</span></div><div class="hero-code"><span class="c-purple">def</span> <span class="c-blue">learn</span>():<br /><span class="indent">print(</span><span class="c-green">"Hello, world!"</span>)<br /><span class="indent c-muted"># خطوة صغيرة، فهم أعمق</span><br /><span class="c-blue">learn</span>()</div></div>
+            <span class="float-tag tag-one">01 <b>فكّر</b></span><span class="float-tag tag-two">02 <b>جرّب</b></span>
+          </div>
+          <div class="hero-bottom"><span>ابدأ من الفكرة، لا من الكود</span><a href="#content" class="start-link">ابدأ القراءة <span aria-hidden="true">↓</span></a></div>
+        </section>
+
+        <section class="reading-area" id="content" aria-label="محتوى الكتاب">
+          <div class="article-tools"><div class="article-kicker"><span class="status-dot"></span><span id="loadStatus" role="status">جارٍ تجهيز محتوى الكتاب…</span></div><button id="backToTop" class="back-top" type="button" aria-label="العودة إلى أعلى الصفحة">↑ <span>أعلى الصفحة</span></button></div>
+          <article class="markdown-body" id="documentContent" aria-busy="true"></article>
+          <div class="load-error" id="loadError" hidden><strong>تعذّر تحميل محتوى الكتاب.</strong><span>أعد تحميل الصفحة للمحاولة مرة أخرى.</span><button type="button" onclick="location.reload()">إعادة المحاولة</button></div>
+          <footer class="article-footer"><div class="footer-mark">Py</div><p>كل برنامج يبدأ بسؤال واضح، وخطوة يمكن اختبارها.</p><a href="#top">العودة إلى البداية ↑</a></footer>
+        </section>
+        <footer class="site-footer"><span>دليل أساسيات البرمجة باستخدام Python</span><span>إعداد <span class="author-name" dir="ltr">Mohamed Yehia Abd EL-Salam</span></span></footer>
+      </main>
+    </div>
+    <div class="mobile-scrim" id="mobileScrim" aria-hidden="true"></div>
+    <noscript><p class="noscript">يحتاج عرض هذا الدليل إلى تفعيل JavaScript في المتصفح.</p></noscript>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
